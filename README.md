@@ -40,7 +40,7 @@ Como jugador de la saga, resulta evidente que al desactivar el combate o las mis
 
 <div style="text-align: center;" align="center">
 
-<img src="./img/AC_recorrido.jpg" width="680" style="display: block; margin: 0 auto; border-radius: 12px;" alt="Recorrido guiado en el Serapeo de Alejandría">
+<img src="./img/AC_recorrido.jpg" width="680" >
 
 **Figura 1**  
 *Exploración guiada en el Serapeo de Alejandría. Elaboración propia (2026) de Discovery Tour: Ancient Egypt (Ubisoft, 2018).*
@@ -51,7 +51,7 @@ El software opera aquí separando los datos visuales (el mundo reconstruido) de 
 
 <div style="text-align: center;" align="center">
 
-<img src="./img/AC_momias.jpg" width="680" style="display: block; margin: 0 auto; border-radius: 12px;" alt="Hibridación de escena 3D y pieza museística real en Discovery Tour">
+<img src="./img/AC_momias.jpg" width="680">
 
 **Figura 2**  
 *Estación histórica sobre momificación: escena 3D y fotografía de piezas museísticas reales. Elaboración propia (2026) de Discovery Tour: Ancient Egypt (Ubisoft, 2018).*
@@ -62,11 +62,11 @@ Esta combinación transforma completamente la experiencia museística, pero sin 
 
 
 
-## Re-descubriendo la hibridacion: *Google Lens*
+## Re-descubriendo la hibridación: *Google Lens*
 
 Si en *Discovery Tour* es el espacio tridimensional de un videojuego lo que funciona como puerta de acceso al conocimiento, en *Google Lens* (lanzado por Google en 2017) ese papel lo asume la cámara de nuestro teléfono móvil. Esta aplicación transforma el funcionamiento de un medio visual tradicional como la fotografía mediante lo que Lev Manovich (2013) denomina **técnicas independientes del medio**, es decir, operaciones propias del software como la buscabilidad o el hiperenlace, y con ello consigue alejarse de la simple suma de una cámara digital y un buscador web.
 
-Tradicionalmente la fotografía ha servido para documentar realidades visibles que posteriormente debían ser interpretadas por un observador humano. Con Google Lens, la captura óptica deja de ser sólo un soporte de representación para operar como una **interfaz de entrada de datos** en tiempo real. Cuando apuntamos el objetivo hacia un entorno físico, el software segmenta los elementos de la escena mediante algoritmos de visión artificial y reconocimiento óptico de caracteres (OCR) y los convierte en una consulta a bases de datos en la red.
+Tradicionalmente la fotografía ha servido para documentar realidades visibles que posteriormente debían ser interpretadas por un observador humano. Con *Google Lens*, la captura óptica deja de ser solo un soporte de representación para operar como una **interfaz de entrada de datos** en tiempo real. Cuando apuntamos el objetivo hacia un entorno físico, el software segmenta los elementos de la escena mediante algoritmos de visión artificial y reconocimiento óptico de caracteres (OCR) y los convierte en una consulta a bases de datos en la red.
 
 <div style="text-align: center;" align="center">
 
@@ -94,15 +94,15 @@ Es en esta conversión donde apreciamos la diferencia con la idea convencional d
 
 ## Reflexión final
 
-Aunque pertenecen a ámbitos tan distintos como la divulgación histórica y la búsqueda visual cotidiana, **Discovery Tour** y **Google Lens** responden a una misma lógica: el software reorganiza medios previos (el museo y la fotografía) al incorporar operaciones computacionales que transforman nuestra forma de usarlos. En ambos casos, el medio deja de ser un soporte cerrado de contemplación para operar como una interfaz activa de exploración y consulta.
+Aunque pertenecen a ámbitos tan distintos como la divulgación histórica y la búsqueda visual cotidiana, *Discovery Tour* y *Google Lens* responden a una misma lógica: el software reorganiza medios previos (el museo y la fotografía) al incorporar operaciones computacionales que transforman nuestra forma de usarlos. En ambos casos, el medio deja de ser un soporte cerrado de contemplación para operar como una interfaz activa de exploración y consulta.
 
 
 
 ### Referencias y Bibliografía
 
 * Google. (2017). *Google Lens* [Software]. https://lens.google/
-* Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital* (O. Fontrodona, Trad.). Paidós. (Obra original publicada en 2001).[cite: 14]
-* Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.[cite: 11]
+* Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital* (O. Fontrodona, Trad.). Paidós. (Obra original publicada en 2001).
+* Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.
 * Ubisoft Montreal. (2018). *Assassin’s Creed Origins - Discovery Tour: Ancient Egypt* [Videojuego]. Ubisoft. https://www.ubisoft.com/es-es/game/assassins-creed/discovery-tour
 
 ### Nota metodológica sobre el uso de IA
