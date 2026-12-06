@@ -113,6 +113,7 @@ Siguiendo las recomendaciones de integridad académica de la UOC sobre el uso de
 
 ---
 
-Licencia: Material Creative Commons desarrollado bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+Licencia: Los textos originales de este repositorio se publican bajo licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). 
 
+Las capturas de pantalla e interfaces mostradas pertenecen a sus respectivos titulares de derechos (Ubisoft y Google) y se incluyen exclusivamente con fines de análisis académico.
 
