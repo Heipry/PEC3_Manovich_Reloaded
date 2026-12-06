@@ -90,17 +90,18 @@ Este proceso ilustra la interacción constante entre la **capa cultural** y la *
 
 Es en esta conversión donde apreciamos la diferencia con la idea convencional de "convergencia" tecnológica, donde cámara y buscador se fundirían hasta perder su identidad. En el caso de *Google Lens* se hibridan sus operaciones: la mirada humana junto con el encuadre fotográfico activa un procesamiento algorítmico que extrae información oculta a simple vista (Manovich, 2013). De este modo, un acto tan básico como el de observar un objeto se transforma en una compleja operación de búsqueda instantánea, redefiniendo la relación entre el usuario y la imagen.
 
-
-
 ## Reflexión final
 
-Aunque pertenecen a ámbitos tan distintos como la divulgación histórica y la búsqueda visual cotidiana, *Discovery Tour* y *Google Lens* responden a una misma lógica: el software reorganiza medios previos (el museo y la fotografía) al incorporar operaciones computacionales que transforman nuestra forma de usarlos. En ambos casos, el medio deja de ser un soporte cerrado de contemplación para operar como una interfaz activa de exploración y consulta.
+Aunque pertenecen a ámbitos tan distintos como la divulgación histórica y la búsqueda visual cotidiana, *Discovery Tour* y *Google Lens* responden a una misma lógica: el software reorganiza medios previos al incorporar operaciones computacionales que transforman nuestra forma de utilizarlos. En ambos casos, el medio deja de ser un soporte cerrado de contemplación para convertirse en una interfaz activa de exploración y consulta.
 
+Sin embargo, ambos ejemplos muestran formas diferentes de relacionarnos con el conocimiento. *Discovery Tour* organiza la experiencia mediante recorridos y contenidos diseñados previamente, mientras que *Google Lens* permite que sea el propio usuario quien inicie la búsqueda a partir de los elementos que encuentra en su entorno. Uno convierte el espacio en un recorrido informativo; el otro convierte la mirada en una consulta.
 
+Esta transformación ilustra una de las ideas centrales de Manovich: el software no se limita a reproducir los medios existentes, sino que modifica sus posibilidades y las operaciones que podemos realizar con ellos. La hibridación no consiste, por tanto, en sumar tecnologías, sino en generar nuevas formas de experimentar, interpretar y acceder a la información.
 
 ### Referencias y Bibliografía
 
 * Google. (2017). *Google Lens* [Software]. https://lens.google/
+* Google. (2018). The era of the camera: Google Lens, one year in. Google. https://blog.google/products-and-platforms/devices/google-lens/google-lens-one-year/
 * Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital* (O. Fontrodona, Trad.). Paidós. (Obra original publicada en 2001).
 * Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC.
 * Ubisoft Montreal. (2018). *Assassin’s Creed Origins - Discovery Tour: Ancient Egypt* [Videojuego]. Ubisoft. https://www.ubisoft.com/es-es/game/assassins-creed/discovery-tour
